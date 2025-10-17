@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbing Website</title>
+    <link rel="stylesheet" href="barber.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+        <!-- <h1>BARBER SHOP</h1> -->
+        <nav class="navebar">
+            <div class="logo"></div>
+            <ul class="navlinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#service">Service</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+<!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="herocontent">
+            <h1>Style your hair with Confidence</h1>
+            <p>Premium barbing Service to help you look and feel your best</p>
+            <a href="#contact" class="btn">Book an Apointment</a>
+        </div>
+        <div class="heroimage">
+            <img src="barb.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- Service Section -->
+     <section id="service" class="service">
+         <h2>Our Services</h2>
+         <div class="servicelist">
+            <div class="service">
+                <img src="hair.jpg" alt="">
+                <h3>Haircuts</h3>
+                <p>Personalized haircult tailored to your style</p>
+            </div>
+
+               <div class="service">
+                <img src="shave.jpg" alt="">
+                <h3>Shaves</h3>
+                <p>Classic and Modern Shaving Style</p>
+            </div>
+
+               <div class="service">
+                <img src="beard.jpg" alt="">
+                <h3>Beard Trimming</h3>
+                <p>Expert beard shaping and maintenace</p>
+            </div>
+         </div>
+     </section>
+
+     <!-- About Section -->
+      <section id="about" class="about">
+        <div class="abouttext">
+            <h2>About our BarberHub</h2>
+            <p>We are modern barbingshop dedicated to providing stylish, professional, and comfortable grooming experiences. Our skilled barbers ensure every cuts and shave to the highest standard 
+            </p>
+        </div>
+        <div class="aboutimage">
+            <img src="" alt="">
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+       <section id="contact" class="contact">
+          <h2>Contact & Booking</h2>
+          <form action="" id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="text" placeholder="Phone Number" required>
+            <input type="text" placeholder="Prefererd Time" required>
+            <button type="submit" class="btn">Book an Appointment</button>
+          </form>
+          <div class="contactinfo">
+            <p> <strong>Address:</strong> 5 Afara Road, FCT </p>
+            <p> <strong>Phone:</strong> + 234 000 000 0000</p>
+            <p> <strong>Hours:</strong> Mon - Sat: 9am - 8pm</p>
+          </div>
+       </section>
+
+     
+
+       <!-- Footer Section -->
+        <footer>
+            <p>&copy;2025 BarberHub. All Right Reserved</p>
+            <div class="social">
+                <a href="#"><i class="fab fa-facebook-f" id="fb"></i></a>
+                <a href="#"><i class="fab fa-twitter" id="twee"></i></a>
+                <a href="#"><i class="fab fa-instagram" id="insta"></i></a>
+            </div>
+        </footer>
+
+  <!-- <div class="popup">
+        <div class="popupcontent">
+            <h3>Booking Successful</h3>
+            <p>Thnaks for choosing <strong>BarberHub</strong>! we'll reach out to you soon to confirm your appointment</p>
+            <button id="closepopup" class="btn">Ok</button>
+        </div>
+       </div> -->
+
+        <script src="barber.js"></script>
+    
+        <script>
+            (function (){
+            emailjs.init()   
+            })
+        </script>
+</body>
+</html>
